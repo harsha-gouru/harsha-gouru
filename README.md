@@ -1,4 +1,4 @@
-# Sri Harsha Gouru
+# Sri 
 
 [![Email](https://img.shields.io/badge/email-gourusriharsha1507%40gmail.com-111?style=flat-square)](mailto:gourusriharsha1507@gmail.com)
 
